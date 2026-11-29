@@ -1,14 +1,14 @@
+<script>
+	import Logo from '../../assets/logo.svelte';
+</script>
+
 <header>
-	<nav>
-		<div class="unifaktur header_logo">Bär</div>
+	<nav aria-label="main navigation">
+		<a href="/" aria-label="home page"><Logo /></a>
 	</nav>
 </header>
 
 <style>
-	.header_logo {
-		font-size: 2rem;
-	}
-
 	header {
 		display: flex;
 		position: sticky;
