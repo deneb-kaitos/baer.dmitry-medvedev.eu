@@ -1,7 +1,7 @@
 <footer>
-	<nav aria-label="Legal">
-		<a href="/legal-notice/">legal notice</a>
-		<a href="/privacy-policy/">privacy policy</a>
+	<nav aria-label="legal links">
+		<a href="/legal-notice/" aria-label="legal notice">legal notice</a>
+		<a href="/privacy-policy/" aria-label="privacy policy">privacy policy</a>
 	</nav>
 </footer>
 
