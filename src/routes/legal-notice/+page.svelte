@@ -143,5 +143,8 @@
 	article {
 		max-width: 80rem;
 		justify-self: center;
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
 	}
 </style>
