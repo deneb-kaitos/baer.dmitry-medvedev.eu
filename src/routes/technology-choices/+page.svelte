@@ -42,7 +42,7 @@
 
 		grid-template-columns: repeat(2, minmax(0, 1fr));
 		grid-template-rows: auto auto;
-		grid-auto-rows: 1fr;
+		grid-auto-rows: auto;
 
 		font-size: 0.9rem;
 	}
