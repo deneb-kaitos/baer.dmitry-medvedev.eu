@@ -1,1 +1,1 @@
-<a href="/how-baer-is-desinged/">how baer is designed</a>
+<a href="/how-baer-is-designed/">How BAER Is Designed</a>
