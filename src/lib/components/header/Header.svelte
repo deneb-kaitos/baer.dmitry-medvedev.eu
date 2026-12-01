@@ -1,26 +1,38 @@
 <script>
 	import Logo from '../../assets/logo.svelte';
+	import { getHeaderMenu } from './context.js';
+
+	const menu = getHeaderMenu();
 </script>
 
 <header>
-	<nav aria-label="main navigation">
+	<nav id="site-header-nav" aria-label="main navigation">
 		<a href="/" aria-label="home page"><Logo /></a>
 	</nav>
+	<div id="site-header-menu">
+		{@render $menu?.()}
+	</div>
 </header>
 
 <style>
 	header {
-		display: flex;
+		grid-area: site-header;
+		display: grid;
+		grid-template-areas:
+			'site-header-nav'
+			'site-header-menu';
+		grid-template-rows: auto auto;
+		gap: calc(var(--grid-gap) / 4);
 		position: sticky;
 		top: 0;
-		z-index: 100;
+		z-index: 999;
 
 		min-height: 3rem;
 		justify-content: center;
 		align-items: center;
-		background-color: var(--color-surface);
 
-		& > nav {
+		& > #site-header-nav {
+			grid-area: site-header-nav;
 			display: grid;
 			grid-auto-flow: column;
 			grid-auto-columns: 1fr;
@@ -28,7 +40,14 @@
 			text-align: center;
 			gap: 0.5rem;
 			padding: 1rem;
-			border-bottom: 1px solid var(--color-border);
+		}
+
+		& > #site-header-menu {
+			grid-area: site-header-menu;
+
+			display: flex;
+			align-items: center;
+			justify-content: center;
 		}
 	}
 </style>

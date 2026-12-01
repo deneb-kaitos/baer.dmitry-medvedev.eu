@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "independence",
+    "title": "Why I operate my own infrastructure"
+  },
+  {
+    "slug": "infrastructure",
+    "title": "Infrastructure requirements"
+  },
+  {
+    "slug": "costs",
+    "title": "What independence costs"
+  },
+  {
+    "slug": "environments",
+    "title": "Development and production environments"
+  },
+  {
+    "slug": "sveltekit",
+    "title": "Why SvelteKit"
+  },
+  {
+    "slug": "articles",
+    "title": "Articles as web documents"
+  },
+  {
+    "slug": "publication",
+    "title": "Build and publication workflow"
+  },
+  {
+    "slug": "zfs-deployment",
+    "title": "ZFS as a deployment mechanism"
+  },
+  {
+    "slug": "request-lifecycle",
+    "title": "Request lifecycle and service isolation"
+  },
+  {
+    "slug": "performance",
+    "title": "Page weight and performance"
+  },
+  {
+    "slug": "observability",
+    "title": "Observability"
+  },
+  {
+    "slug": "resilience",
+    "title": "Resilience and external dependencies"
+  },
+  {
+    "slug": "maintenance",
+    "title": "Maintenance"
+  }
+]
