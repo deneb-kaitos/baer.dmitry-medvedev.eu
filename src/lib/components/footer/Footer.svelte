@@ -8,14 +8,19 @@
 
 <style>
 	footer {
+		grid-area: site-footer;
+		position: sticky;
+		bottom: 0;
+		z-index: 999;
+
+		background-color: var(--color-normal-bg);
+
 		& > nav {
 			display: flex;
 			justify-content: center;
 			align-items: center;
+			flex-wrap: wrap;
 			gap: 0.5rem;
-			border-top: 1px solid var(--color-border);
-			background-color: var(--color-surface);
-			font-size: 0.85rem;
 
 			min-height: 3rem;
 

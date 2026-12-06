@@ -4,80 +4,12 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="text-scale" content="scale" />
+    <link rel="stylesheet" href="%sveltekit.assets%/shiki.css" />
+
 		%sveltekit.head%
-  <style>
-    @font-face {
-	    font-family: 'Recursive';
-	    src: url('/fonts/recursive/Recursive_VF_1.085.woff2') format('woff2');
-	    font-weight: 300 1000;
-	    font-style: oblique 0deg 15deg;
-	    font-display: swap;
-    }
 
-    :root {
-      --font-family: 'Recursive';
-      --font-mono: 0;
-      --font-casual: 0;
-      --font-cursive: 0.5;
-
-      --font-variation-settings: "MONO" var(--font-mono), "CASL" var(--font-casual), "CRSV" var(--font-cursive);
-    }
-
-    :root {
-	    color-scheme: light;
-
-	    --color-background: #eceff4;
-	    --color-surface:    #e5e9f0;
-	    --color-text:       #2e3440;
-	    --color-text-muted: #4c566a;
-	    --color-border:     #d8dee9;
-	    --color-accent:     #45658c;
-    }
-
-    @media (prefers-color-scheme: dark) {
-	    :root {
-		    color-scheme: dark;
-
-		    --color-background: #2e3440;
-		    --color-surface:    #3b4252;
-		    --color-text:       #eceff4;
-		    --color-text-muted: #d8dee9;
-		    --color-border:     #4c566a;
-		    --color-accent:     #88c0d0;
-	    }
-    }
-
-    body {
-	    margin: 0;
-	    display: grid;
-	    grid-template-rows: auto 1fr auto;
-	    min-height: 100dvh;
-
-	    background-color: var(--color-background);
-	    color: var(--color-text);
-
-      font-family: var(--font-family);
-      font-weight: 400;
-      font-size: 1.25rem;
-      font-variation-settings: var(--font-variation-settings);
-    }
-
-    code,
-    pre,
-    kbd,
-    samp {
-      --font-mono: 1;
-
-      font-family: var(--font-family);
-    }
-
-    a {
-	    color: var(--color-accent);
-      text-decoration: none;
-    }
-  </style>
 	</head>
 	<body data-sveltekit-preload-data="hover">
-		<div style="display: contents">%sveltekit.body%</div>
+		<div id="sveltekit_body">%sveltekit.body%</div>
 	</body>
 </html>

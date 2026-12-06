@@ -1,0 +1,396 @@
+/* Typography */
+
+:root {
+	--font-family: 'Roboto Flex Variable', sans-serif;
+
+	/* Body */
+
+	--font-body-size:         1.5rem;
+	--font-body-weight:       430;
+	--font-body-stretch:      105%;
+	--font-body-line-height:  1.6;
+	--font-body-optical-size: 14;
+	--font-body-grade:        25;
+
+	/* Headings */
+
+	--font-heading-weight:         600;
+	--font-heading-stretch:        105%;
+	--font-heading-line-height:    1.2;
+	--font-heading-letter-spacing: -0.015em;
+
+	--font-h1-size:    3.5rem;
+	--font-h1-weight:  550;
+	--font-h1-stretch: 110%;
+
+	--font-h2-size:    2.5rem;
+	--font-h2-weight:  620;
+	--font-h2-stretch: 105%;
+
+	--font-h3-size:    1.75rem;
+	--font-h3-weight:  580;
+	--font-h3-stretch: 100%;
+
+	--font-h4-size: 1.5rem;
+	--font-h5-size: 1.375rem;
+	--font-h6-size: 1.25rem;
+
+	/* Navigation */
+
+	--font-navigation-size:        1.125rem;
+	--font-navigation-weight:      450;
+	--font-navigation-stretch:     100%;
+	--font-navigation-line-height: 1.4;
+
+	/* Footer */
+
+	--font-footer-size:        1rem;
+	--font-footer-weight:      400;
+	--font-footer-stretch:     100%;
+	--font-footer-line-height: 1.4;
+
+	/* Captions */
+
+	--font-caption-size:        1.125rem;
+	--font-caption-weight:      400;
+	--font-caption-stretch:     100%;
+	--font-caption-line-height: 1.4;
+
+	/* Code */
+
+	--font-code-family:      ui-monospace, monospace;
+	--font-code-size:        0.9em;
+	--font-code-line-height: 1.5;
+}
+
+/* Light palette */
+
+:root {
+	color-scheme: light;
+
+	--palette-bg:        #f7f6f2;
+	--palette-bg-subtle: #edece7;
+
+	--palette-fg:        #242424;
+	--palette-fg-muted:  #626262;
+
+	--palette-border:    #d8d6d0;
+	--palette-accent:    #8b302c;
+}
+
+/* Dark palette */
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		color-scheme: dark;
+
+		--palette-bg:        #1c1b19;
+		--palette-bg-subtle: #262420;
+
+		--palette-fg:        #e8e5dd;
+		--palette-fg-muted:  #aaa69d;
+
+		--palette-border:    #46433e;
+		--palette-accent:    #dfa096;
+	}
+}
+
+/* Semantic highlight groups */
+
+:root {
+	/* Normal */
+
+	--color-normal-bg:     var(--palette-bg);
+	--color-normal-fg:     var(--palette-fg);
+	--color-normal-border: var(--palette-border);
+
+	/* Muted */
+
+	--color-muted-fg: var(--palette-fg-muted);
+
+	/* Heading */
+
+	--color-heading-fg: var(--palette-fg);
+
+	/* Link */
+
+	--color-link-fg: var(--palette-accent);
+
+	/* Surface */
+
+	--color-surface-bg:     var(--palette-bg-subtle);
+	--color-surface-fg:     var(--palette-fg);
+	--color-surface-border: var(--palette-border);
+
+	/* Float */
+
+	--color-float-bg:     var(--palette-bg-subtle);
+	--color-float-fg:     var(--palette-fg);
+	--color-float-border: var(--palette-border);
+
+	/* Selection */
+
+	--color-selection-bg: var(--palette-accent);
+	--color-selection-fg: var(--palette-bg);
+
+	/* Logo */
+
+	--color-logo-fg: var(--color-normal-fg);
+}
+
+/* Spacing */
+
+:root {
+	--space-1:  0.25rem;
+	--space-2:  0.5rem;
+	--space-3:  0.75rem;
+	--space-4:  1rem;
+	--space-6:  1.5rem;
+	--space-8:  2rem;
+	--space-10: 2.5rem;
+	--space-12: 3rem;
+	--space-16: 4rem;
+}
+
+/* Semantic spacing */
+
+:root {
+	--space-paragraph:      var(--space-6);
+	--space-list-item:      var(--space-2);
+	--space-list-indent:    var(--space-8);
+	--space-section:        var(--space-12);
+	--space-heading-before: var(--space-10);
+	--space-heading-after:  var(--space-4);
+	--space-control-gap:    var(--space-2);
+}
+
+/* Layout */
+
+:root {
+	--line-height: 1.95rem;
+	--grid-gap: 1rem;
+	--content-default-width: 80rem;
+	--logo-height: 3rem;
+}
+
+/* Document */
+
+body {
+	margin: 0;
+	min-height: 100dvh;
+
+	background-color: var(--color-normal-bg);
+	color: var(--color-normal-fg);
+
+	font-family: var(--font-family);
+	font-size: var(--font-body-size);
+	font-weight: var(--font-body-weight);
+	font-stretch: var(--font-body-stretch);
+	line-height: var(--font-body-line-height);
+
+	font-variation-settings:
+		"opsz" var(--font-body-optical-size),
+		"GRAD" var(--font-body-grade);
+}
+
+#sveltekit_body {
+	display: grid;
+	grid-auto-flow: row;
+	gap: var(--grid-gap);
+
+	grid-template-areas:
+		'site-header'
+		'site-main'
+		'site-footer';
+
+	grid-template-rows: auto 1fr auto;
+	min-height: 100dvh;
+}
+
+/* Paragraphs */
+
+main p {
+	margin-block: 0 var(--space-paragraph);
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	color: var(--color-heading-fg);
+
+	font-family: var(--font-family);
+	font-weight: var(--font-heading-weight);
+	font-stretch: var(--font-heading-stretch);
+	font-optical-sizing: auto;
+	font-variation-settings: normal;
+
+	line-height: var(--font-heading-line-height);
+	letter-spacing: var(--font-heading-letter-spacing);
+
+	margin-block:
+		var(--space-heading-before)
+		var(--space-heading-after);
+  text-transform: capitalize;
+}
+
+h1 {
+	font-size: var(--font-h1-size);
+	font-weight: var(--font-h1-weight);
+	font-stretch: var(--font-h1-stretch);
+
+	margin-block-start: var(--space-4);
+}
+
+h2 {
+	font-size: var(--font-h2-size);
+	font-weight: var(--font-h2-weight);
+	font-stretch: var(--font-h2-stretch);
+}
+
+h3 {
+	font-size: var(--font-h3-size);
+	font-weight: var(--font-h3-weight);
+	font-stretch: var(--font-h3-stretch);
+}
+
+h4 {
+	font-size: var(--font-h4-size);
+}
+
+h5 {
+	font-size: var(--font-h5-size);
+}
+
+h6 {
+	font-size: var(--font-h6-size);
+}
+
+/* Site navigation */
+
+#sveltekit_body > header {
+	font-family: var(--font-family);
+	font-size: var(--font-navigation-size);
+	font-weight: var(--font-navigation-weight);
+	font-stretch: var(--font-navigation-stretch);
+	line-height: var(--font-navigation-line-height);
+
+	font-optical-sizing: auto;
+	font-variation-settings: normal;
+}
+
+/* Site footer */
+
+#sveltekit_body > footer {
+	font-family: var(--font-family);
+	font-size: var(--font-footer-size);
+	font-weight: var(--font-footer-weight);
+	font-stretch: var(--font-footer-stretch);
+	line-height: var(--font-footer-line-height);
+
+	font-optical-sizing: auto;
+	font-variation-settings: normal;
+}
+
+/* Captions */
+
+figcaption,
+caption {
+	font-family: var(--font-family);
+	font-size: var(--font-caption-size);
+	font-weight: var(--font-caption-weight);
+	font-stretch: var(--font-caption-stretch);
+	line-height: var(--font-caption-line-height);
+
+	font-optical-sizing: auto;
+	font-variation-settings: normal;
+}
+
+/* Code */
+
+code,
+pre,
+kbd,
+samp {
+	font-family: var(--font-code-family);
+	font-size: var(--font-code-size);
+	font-stretch: normal;
+	font-variation-settings: normal;
+}
+
+pre {
+	line-height: var(--font-code-line-height);
+}
+
+pre code {
+	font-size: inherit;
+}
+
+/* Hyperlinks */
+
+a {
+	color: var(--color-link-fg);
+	text-decoration-thickness: 0.06em;
+	text-underline-offset: 0.15em;
+
+  pointer-events: all;
+}
+
+/* Lists */
+
+ul {
+	display: grid;
+	grid-auto-flow: row;
+	gap: 1rem;
+}
+
+article ul,
+article ol {
+	display: grid;
+	grid-auto-flow: row;
+	gap: var(--space-list-item);
+
+	margin-block: 0 var(--space-paragraph);
+	padding-inline-start: var(--space-list-indent);
+}
+
+/* Sections */
+
+article > section + section {
+	margin-block-start: var(--space-section);
+}
+
+article > section + section > :is(h2, h3, h4, h5, h6):first-child {
+	margin-block-start: 0;
+}
+
+/* Text selection */
+
+::selection {
+	background-color: var(--color-selection-bg);
+	color: var(--color-selection-fg);
+}
+
+
+.code-block {
+	min-inline-size: 0;
+  
+  & pre {
+	  padding: 1rem;
+	  border-radius: 3px;
+	  white-space: pre-wrap;
+	  overflow-wrap: anywhere;
+
+    user-select: text;
+    pointer-events: all;
+  }
+
+  & a {
+    cursor: help;
+  }
+}
+

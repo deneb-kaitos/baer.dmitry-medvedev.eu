@@ -1,0 +1,14 @@
+Svelte logo — Svelte
+https://github.com/sveltejs/branding
+
+FreeBSD logo — The FreeBSD Foundation
+https://www.freebsd.org/logo/
+SVG source: https://github.com/gilbarbara/logos/blob/main/logos/freebsd.svg
+
+Neovim mark — Jason Long
+https://github.com/neovim/neovim.github.io/blob/master/static/logos/neovim-mark.svg
+Creative Commons Attribution 3.0 Unported: https://creativecommons.org/licenses/by/3.0/
+
+Zig mark — Zig project
+https://github.com/ziglang/logo
+Creative Commons Attribution-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/

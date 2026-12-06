@@ -1,0 +1,1 @@
+data/jails/datacenter/profiles/thin_node/root  readonly  on      local
