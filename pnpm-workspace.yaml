@@ -1,3 +1,14 @@
 engineStrict: true
 allowBuilds:
   esbuild: true
+permissions:
+  '@sveltejs/vite-devtools-svelte':
+    skills: [vite-devtools-svelte-perf-audit, vite-devtools-svelte-perf-fix]
+skills:
+  dirs:
+    - .agent/skills
+    - .agents/skills
+    - .claude/skills
+    - .cursor/skills
+    - .gemini/skills
+    - .github/skills

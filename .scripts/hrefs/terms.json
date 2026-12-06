@@ -1,0 +1,38 @@
+{
+  "FreeBSD-runtime": [
+    "freebsd"
+  ],
+  "awk": [
+    "freebsd"
+  ],
+  "doas": [
+    "freebsd"
+  ],
+  "freebsd-version": [
+    "freebsd"
+  ],
+  "get": [],
+  "jail": [
+    "freebsd"
+  ],
+  "mount": [
+    "freebsd"
+  ],
+  "pkg": [
+    "freebsd"
+  ],
+  "query": [],
+  "readonly": [
+    "freebsd"
+  ],
+  "restart": [],
+  "service": [
+    "freebsd"
+  ],
+  "set": [],
+  "update": [],
+  "upgrade": [],
+  "zfs": [
+    "freebsd"
+  ]
+}

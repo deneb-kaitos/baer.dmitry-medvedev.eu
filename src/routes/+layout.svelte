@@ -1,4 +1,7 @@
 <script>
+	import '@fontsource-variable/roboto-flex/full.css';
+	import '../app.css';
+
 	import { initHeaderMenu } from '#lib/components/header/context.js';
 	import favicon from '#lib/assets/favicon.svg';
 	import Header from '#lib/components/header/Header.svelte';

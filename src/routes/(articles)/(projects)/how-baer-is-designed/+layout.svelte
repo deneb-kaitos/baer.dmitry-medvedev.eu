@@ -66,8 +66,15 @@
 		border: 1px solid var(--color-normal-border);
 		background: var(--color-surface-bg);
 		color: var(--color-surface-fg);
-		font: inherit;
-		font-size: 0.9rem;
+
+		font-family: var(--font-family);
+		font-size: var(--font-navigation-size);
+		font-weight: var(--font-navigation-weight);
+		font-stretch: var(--font-navigation-stretch);
+		line-height: var(--font-navigation-line-height);
+		font-optical-sizing: auto;
+		font-variation-settings: normal;
+
 		cursor: pointer;
 	}
 

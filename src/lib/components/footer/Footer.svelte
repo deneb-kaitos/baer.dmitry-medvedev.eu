@@ -9,9 +9,9 @@
 <style>
 	footer {
 		grid-area: site-footer;
-		z-index: 999;
 		position: sticky;
 		bottom: 0;
+		z-index: 999;
 
 		background-color: var(--color-normal-bg);
 
@@ -19,8 +19,8 @@
 			display: flex;
 			justify-content: center;
 			align-items: center;
+			flex-wrap: wrap;
 			gap: 0.5rem;
-			font-size: 0.85rem;
 
 			min-height: 3rem;
 

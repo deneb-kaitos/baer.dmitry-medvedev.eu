@@ -1,0 +1,86 @@
+[
+  {
+    "id": "sveltekit",
+    "title": "SvelteKit and Svelte",
+    "logo": "./logos/svelte.svg",
+    "website": "https://svelte.dev/",
+    "description": "“It’s basically as fast as vanilla JS, which makes sense because it is vanilla JS – just vanilla JS that you didn’t have to write.”<br><small>— Rich Harris, 2016</small>",
+    "reading": [
+      {
+        "title": "Virtual DOM is pure overhead — Rich Harris",
+        "href": "https://svelte.dev/blog/virtual-dom-is-pure-overhead"
+      },
+      {
+        "title": "Frameworks without the framework — Rich Harris",
+        "href": "https://svelte.dev/blog/frameworks-without-the-framework"
+      }
+    ],
+    "donation": {
+      "title": "Donate to Svelte",
+      "href": "https://opencollective.com/svelte"
+    }
+  },
+  {
+    "id": "freebsd",
+    "title": "FreeBSD",
+    "logo": "./logos/freebsd.svg",
+    "website": "https://www.freebsd.org/",
+    "description": "“By accounting for bandwidth and CPU utilization, we get about 375 gigs at about 53% busy CPU with FreeBSD.”<br><small>— Drew Gallatin, Netflix Open Connect</small>",
+    "reading": [
+      {
+        "title": "Quare FreeBSD? — vermaden",
+        "href": "https://vermaden.wordpress.com/2020/09/07/quare-freebsd/"
+      },
+      {
+        "title": "How Netflix serves encrypted video at 400 Gb/s on FreeBSD",
+        "href": "https://freebsdfoundation.org/end-user-stories/netflix-case-study/"
+      }
+    ],
+    "donation": {
+      "title": "Donate to the FreeBSD Foundation",
+      "href": "https://freebsdfoundation.org/donate-to-freebsd-foundation/"
+    }
+  },
+  {
+    "id": "neovim",
+    "title": "Neovim",
+    "logo": "./logos/neovim.svg",
+    "website": "https://neovim.io/",
+    "description": "“Retain the character of Vim—fast, versatile, quasi-minimal.”<br><small>— The Neovim project, <cite>Vision</cite></small>",
+    "reading": [
+      {
+        "title": "The Compositional Nature of Vim — Ismail Badawi",
+        "href": "https://ismail.badawi.io/blog/the-compositional-nature-of-vim/"
+      },
+      {
+        "title": "How Neovim 0.11 made highlighting and folding faster",
+        "href": "https://neovim.io/doc/user/news-0.11/#news-0.11-perf"
+      }
+    ],
+    "donation": {
+      "title": "Donate to Neovim",
+      "href": "https://neovim.io/sponsors/"
+    }
+  },
+  {
+    "id": "zig",
+    "title": "Zig",
+    "logo": "./logos/zig.svg",
+    "website": "https://ziglang.org/",
+    "description": "“The most natural way to write a program should result in top-of-the-line runtime performance, equivalent to or better than C.”<br><small>— Andrew Kelley, 2016</small>",
+    "reading": [
+      {
+        "title": "Why I designed Zig — Andrew Kelley",
+        "href": "https://andrewkelley.me/post/intro-to-zig.html"
+      },
+      {
+        "title": "Why Zig When There is Already C++, D, and Rust?",
+        "href": "https://ziglang.org/learn/why_zig_rust_d_cpp/"
+      }
+    ],
+    "donation": {
+      "title": "Donate to the Zig Software Foundation",
+      "href": "https://ziglang.org/zsf/"
+    }
+  }
+]
